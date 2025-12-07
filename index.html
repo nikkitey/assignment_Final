@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Little Love Notes – Daily Affirmations</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <h1>Little Love Notes</h1>
+        <p class="tagline">
+            A tiny corner of the internet to remind you who you are. ✨
+        </p>
+    </header>
+
+    <main class="container">
+        <!-- MAIN CARD -->
+        <section class="card" id="affirmation-card">
+            <h2>Today’s Reminder</h2>
+            <p id="affirmation-text" class="show">
+                Take a breath, relax your shoulders, and click the button when you’re ready for a little love note.
+            </p>
+
+            <div class="buttons">
+                <button id="new-affirmation-btn">✨ Send Me a Love Note</button>
+                <button id="reset-stats-btn" class="secondary">Clear My Stats</button>
+            </div>
+        </section>
+
+        <!-- STATS CARD -->
+        <section class="card stats-card">
+            <h2>Mini Check-In</h2>
+            <p>Love notes opened today: <span id="click-count">0</span></p>
+            <p>Last time you clicked: <span id="last-click-time">—</span></p>
+            <p style="margin-top:0.6rem; font-size:0.9rem; color:#666;">
+                Every click is you choosing yourself, even for a moment. 💗
+            </p>
+        </section>
+
+        <!-- INFO CARD -->
+        <section class="card info-card">
+            <h2>A Little Note From Me</h2>
+            <p>
+                I made this page as a soft landing spot. When life feels loud,
+                you can pause here, open a love note, and remember that you matter.
+            </p>
+            <p>
+                For my Digital Media Programming final, I used what we learned in class
+                to make this space interactive and a little bit magical:
+            </p>
+            <ul style="margin-top:0.4rem; padding-left:1.1rem; font-size:0.95rem;">
+                <li>The page shows a new message every time you click.</li>
+                <li>It keeps count of how many love notes you’ve opened.</li>
+                <li>It remembers the last time you gifted yourself a reminder.</li>
+                <li>It quietly pulls extra messages from a simple text file in the background.</li>
+            </ul>
+            <p style="margin-top:0.6rem; font-size:0.9rem; color:#666;">
+                Built with care by Nicole Tey.
+            </p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; <span id="year"></span> Little Love Notes – Nicole Tey</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
